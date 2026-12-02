@@ -2,6 +2,8 @@
 
 숫자와 소수를 입력해 더하기, 빼기, 곱하기, 나누기를 할 수 있는 한 페이지 계산기입니다. 화면 버튼과 키보드로 조작할 수 있으며, 표시창에서 현재 입력값과 결과를 확인할 수 있습니다.
 
+[GitHub Pages에서 계산기 열기](https://youseokgoodgood.github.io/calculator-site/)
+
 ## 실행 방법
 
 브라우저에서 [dist/index.html](dist/index.html)을 엽니다. 별도 설치나 빌드는 필요 없습니다.
