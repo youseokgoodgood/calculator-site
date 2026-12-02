@@ -1,0 +1,105 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  background: #101b26;
+  color: #f2f8ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: clamp(12px, 4vw, 32px);
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 0%, #253a49, #101b26 70%);
+}
+
+.calculator {
+  width: min(100%, 410px);
+  padding: clamp(16px, 5vw, 28px);
+  border: 1px solid #334655;
+  border-radius: 28px;
+  background: #172633;
+  box-shadow: 0 24px 65px #070c13a0;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 1.125rem;
+  letter-spacing: -.025em;
+}
+
+.screen {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  margin-bottom: 16px;
+  padding: 16px;
+  border: 1px solid #2c4250;
+  border-radius: 16px;
+  background: #0e1922;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.expression {
+  min-height: 1.5em;
+  color: #a9b9c8;
+  font-size: .875rem;
+}
+
+output {
+  display: block;
+  font-size: clamp(1.55rem, 7vw, 2.7rem);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  font-weight: 650;
+}
+
+output.error {
+  color: #ffc0b8;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(6px, 2vw, 10px);
+}
+
+button {
+  min-height: clamp(48px, 14vw, 64px);
+  padding: 0;
+  border: 1px solid #364a5a;
+  border-radius: 13px;
+  background: #253747;
+  color: inherit;
+  font: 650 1.25rem system-ui, sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button.wide { grid-column: span 2; }
+button.utility { background: #334758; }
+button.operator { background: #203d43; color: #adf3dd; }
+button.equals { background: #9ceacc; color: #112c28; border-color: #9ceacc; }
+button.operator[aria-pressed="true"] { background: #adf3dd; color: #112c28; }
+button:focus-visible { outline: 2px solid #b6f9e4; outline-offset: 2px; }
+button:active { filter: brightness(.84); }
+@media (hover: hover) {
+  button:hover { filter: brightness(1.15); }
+}
+
+.shortcuts {
+  margin: 16px 0 0;
+  color: #a9b9c8;
+  font-size: .8125rem;
+  line-height: 1.5;
+  text-align: center;
+}
