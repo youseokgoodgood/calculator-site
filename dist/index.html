@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b26">
+  <title>계산기</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./calculator.js" defer></script>
+</head>
+<body>
+  <main class="calculator" aria-labelledby="title">
+    <h1 id="title">계산기</h1>
+    <div class="screen">
+      <div id="expression" class="expression"></div>
+      <output id="display" aria-label="계산 결과" aria-live="polite">0</output>
+    </div>
+    <div class="keys" aria-label="계산기 키패드">
+      <button class="utility wide" data-key="clear" aria-label="지우기 (전체 초기화)">지우기</button>
+      <button class="utility" data-key="delete" aria-label="한 자리 지우기">⌫</button>
+      <button class="operator" data-key="/" aria-label="나누기" aria-pressed="false">÷</button>
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button class="operator" data-key="*" aria-label="곱하기" aria-pressed="false">×</button>
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button class="operator" data-key="-" aria-label="빼기" aria-pressed="false">−</button>
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button class="operator" data-key="+" aria-label="더하기" aria-pressed="false">+</button>
+      <button class="wide" data-key="0">0</button>
+      <button data-key="." aria-label="소수점">.</button>
+      <button class="equals" data-key="=" aria-label="계산하기">=</button>
+    </div>
+    <p class="shortcuts">Enter 계산 · Backspace 한 자리 삭제 · Esc 초기화</p>
+  </main>
+</body>
+</html>
